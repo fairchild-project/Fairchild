@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Výučbové video</title>
+</head>
+<body>
+    <p id="status">Otváram výučbové video...</p>
+    <script>
+        // SEM VLOŽ ODKAZ NA VIDEO
+        const videoURL = "https://maksym.mykhei.website.tuke.sk/Monografie%20a%20u%C4%8Debnice/02.TVPD-2Kvideo.mp4";
+
+        if (videoURL === "https://SEM-VLOZ-LINK") {
+            document.getElementById("status").textContent = "Odkaz na video zatiaľ nie je nastavený.";
+        } else {
+            window.location.replace(videoURL);
+        }
+    </script>
+</body>
+</html>
